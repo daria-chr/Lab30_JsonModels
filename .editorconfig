@@ -1,0 +1,2 @@
+[*.cs]
+csharp_new_line_befor_open_brace=none
