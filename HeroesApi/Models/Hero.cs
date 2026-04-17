@@ -15,6 +15,7 @@ public enum Universe
 
 public class Hero
 {
+    public int Id { get; set; }
     [JsonPropertyName("name")]
     public string Name { get; set; } = string.Empty;
     public string RealName { get; set; } = string.Empty;
@@ -24,6 +25,6 @@ public class Hero
     public Weapon Weapon { get; set; } = new();
 
     [JsonIgnore]
-public string? InternalNotes { get; set; }
-  
+    public string? InternalNotes { get; set; }
+
 }
